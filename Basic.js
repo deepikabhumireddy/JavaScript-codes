@@ -64,9 +64,3 @@ let hasID = true;
 console.log(age >= 18 && hasID);
 console.log(age >= 18 || hasID);
 console.log(!hasID);
-
-let length = 10;
-let breadth = 5;
-
-console.log("Area:", length * breadth);
-console.log("Perimeter:", 2 * (length + breadth));
